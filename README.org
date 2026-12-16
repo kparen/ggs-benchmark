@@ -8,6 +8,7 @@ Custom LoC is a rough estimate of porting difficulty to other (non-GGS) systems 
 | matmul     |          6 |          99 |
 | flip-graph |          8 |          10 |
 | e-syn      |          5 |         479 |
+| cranelift  |       7188 |         200 |
 * Adding benchmarks
 A benchmark family should typically consist of a directory with two files =problem.lisp= and =instance.cpk=, and an entry in =ggs-benchmark.asd=. =problem.lisp= should only contain necessary definitions for the rewrite system, and a =defbenchmark= form. Helpers to e.g. generate the instances should live in other files.
 
@@ -16,3 +17,7 @@ A benchmark family should typically consist of a directory with two files =probl
 An instance is a plist =:name :lhs [:rhs] [:target-cost]=. =instance.cpk= is a list of instances written with [[https://github.com/conspack/cl-conspack][conspack]] by =write-instance-file file instances=, which keeps shared subterms shared, and is read when the benchmark is loaded.
 
 See [[./matmul/problem.lisp]] for a minimal example.
+
+* Misc
+
+- Some of the benchmarks are quite large. To compile cranelift you may need up to a 16Gb heap, and to run it you may need to increase your call stack size.

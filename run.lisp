@@ -223,7 +223,7 @@ that returns the cost history when called without argument."
                          (float-features:with-float-traps-masked t
                            (run-backend backend benchmark p :max-time max-time :nproc nproc :workers workers
                                                               :early-stop early-stop))
-                       (format stream "~a,~a,~a~{,~a~},~{~,3f:~a~^;~}~%" best-term best-cost
+                       (format stream "~a,~a~{,~a~},~{~,3f:~a~^;~}~%" best-cost
                                (problem-target-cost benchmark p)
                                (plist-values (remove-from-plist plist :cost-history))
                                (loop for (time cost) in (getf plist :cost-history)

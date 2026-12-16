@@ -11,4 +11,6 @@
                (:module "flip-graph"
                 :components ((:file "problem")))
                (:module "e-syn"
+                :components ((:file "problem")))
+               (:module "cranelift"
                 :components ((:file "problem")))))

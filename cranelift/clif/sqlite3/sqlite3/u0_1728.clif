@@ -1,0 +1,933 @@
+function u0:1728(i64 vmctx, i64, i32, i32, i32) tail {
+    region0 = 123 ""
+    region1 = 160 ""
+    region2 = 250 ""
+    region3 = 215 ""
+    region4 = 105 ""
+    region5 = 61 ""
+    gv0 = vmctx
+    gv1 = load.i64 notrap aligned readonly can_move region0 gv0+8
+    gv2 = load.i64 notrap aligned region1 gv1+24
+    sig0 = (i64 vmctx, i64, i32) -> i32 tail
+    sig1 = (i64 vmctx, i64, i32, i32, i32, i32) -> i32 tail
+    sig2 = (i64 vmctx, i64, i32) tail
+    sig3 = (i64 vmctx, i64, i32, i32, i32) tail
+    sig4 = (i64 vmctx, i64, i32, i32) tail
+    sig5 = (i64 vmctx, i64, i32, i32, i32) -> i32 tail
+    fn0 = colocated u0:120 sig0
+    fn1 = colocated u0:1719 sig1
+    fn2 = colocated u0:1720 sig2
+    fn3 = colocated u0:1727 sig2
+    fn4 = colocated u0:103 sig3
+    fn5 = colocated u0:1607 sig4
+    fn6 = colocated u0:113 sig3
+    fn7 = colocated u0:2356 sig5
+    fn8 = colocated u0:1723 sig2
+    fn9 = colocated u0:1729 sig0
+    fn10 = colocated u0:108 sig3
+    fn11 = colocated u0:121 sig2
+    stack_limit = gv2
+
+                                block0(v0: i64, v1: i64, v2: i32, v3: i32, v4: i32):
+@81c7d                              v5 = iconst.i32 0
+@81c7f                              v6 = f64const 0.0
+@81c81                              v7 = iconst.i32 0
+@81c83                              v8 = iconst.i64 0
+@81c85                              v9 = iconst.i32 0
+@81c87                              v10 = load.i32 notrap aligned region2 v0+416
+@81c89                              v11 = iconst.i32 432
+@81c8c                              v12 = isub v10, v11  ; v11 = 432
+@81c8f                              store notrap aligned region2 v12, v0+416
+@81c95                              v13 = iconst.i32 0
+@81c95                              v14 = icmp eq v3, v13  ; v13 = 0
+@81c95                              v15 = uextend.i32 v14
+@81c96                              brif v15, block2, block3
+
+                                block3:
+@81c9a                              v16 = uextend.i64 v4
+@81c9a                              v17 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81c9a                              v18 = iadd v17, v16
+@81c9a                              v19 = load.i32 little region5 v18
+@81c9d                              v20 = call fn0(v0, v0, v19)
+@81ca2                              v21 = iconst.i32 0
+@81ca2                              v22 = icmp eq v20, v21  ; v21 = 0
+@81ca2                              v23 = uextend.i32 v22
+@81ca3                              brif v23, block2, block4
+
+                                block4:
+@81ca9                              v24 = iconst.i32 1
+@81cab                              v25 = isub.i32 v3, v24  ; v24 = 1
+@81cae                              v26 = iconst.i32 4
+@81cb0                              v27 = iadd.i32 v4, v26  ; v26 = 4
+@81cb3                              v28 = iconst.i32 384
+@81cb6                              v29 = iadd.i32 v12, v28  ; v28 = 384
+@81cb7                              v30 = call fn1(v0, v0, v2, v25, v27, v29)
+@81cba                              brif v30, block2, block5
+
+                                block5:
+@81cbe                              v31 = uextend.i64 v2
+@81cbe                              v32 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81cbe                              v33 = iadd v32, v31
+@81cbe                              v34 = load.i32 little region5 v33
+@81cc1                              v35 = uextend.i64 v34
+@81cc1                              v36 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81cc1                              v37 = iadd v36, v35
+@81cc1                              v38 = iconst.i64 20
+@81cc1                              v39 = iadd v37, v38  ; v38 = 20
+@81cc1                              v40 = load.i32 little region5 v39
+@81cc4                              v41 = uextend.i64 v40
+@81cc4                              v42 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81cc4                              v43 = iadd v42, v41
+@81cc4                              v44 = iconst.i64 120
+@81cc4                              v45 = iadd v43, v44  ; v44 = 120
+@81cc4                              v46 = load.i32 little region5 v45
+@81ccb                              v47 = iconst.i32 0
+@81ccd                              v48 = uextend.i64 v12
+@81ccd                              v49 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81ccd                              v50 = iadd v49, v48
+@81ccd                              v51 = iconst.i64 380
+@81ccd                              v52 = iadd v50, v51  ; v51 = 380
+@81ccd                              istore16 little region5 v47, v52  ; v47 = 0
+@81cd3                              v53 = iconst.i32 0
+@81cd5                              v54 = uextend.i64 v12
+@81cd5                              v55 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81cd5                              v56 = iadd v55, v54
+@81cd5                              v57 = iconst.i64 376
+@81cd5                              v58 = iadd v56, v57  ; v57 = 376
+@81cd5                              store little region5 v53, v58  ; v53 = 0
+@81cdd                              v59 = uextend.i64 v12
+@81cdd                              v60 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81cdd                              v61 = iadd v60, v59
+@81cdd                              v62 = iconst.i64 372
+@81cdd                              v63 = iadd v61, v62  ; v62 = 372
+@81cdd                              store little region5 v46, v63
+@81ce3                              v64 = iconst.i32 0
+@81ce5                              v65 = uextend.i64 v12
+@81ce5                              v66 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81ce5                              v67 = iadd v66, v65
+@81ce5                              v68 = iconst.i64 368
+@81ce5                              v69 = iadd v67, v68  ; v68 = 368
+@81ce5                              store little region5 v64, v69  ; v64 = 0
+@81ceb                              v70 = iconst.i64 0
+@81ced                              v71 = uextend.i64 v12
+@81ced                              v72 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81ced                              v73 = iadd v72, v71
+@81ced                              v74 = iconst.i64 360
+@81ced                              v75 = iadd v73, v74  ; v74 = 360
+@81ced                              store little region5 v70, v75  ; v70 = 0
+@81cf3                              v76 = iconst.i32 384
+@81cf6                              v77 = iadd.i32 v12, v76  ; v76 = 384
+@81cf7                              call fn2(v0, v0, v77)
+@81cfc                              v78 = iconst.i32 384
+@81cff                              v79 = iadd.i32 v12, v78  ; v78 = 384
+@81d00                              call fn3(v0, v0, v79)
+@81d03                              v80 = iconst.i32 0
+@81d07                              v81 = iconst.i32 0
+@81d0b                              jump block6(v81, v80)  ; v81 = 0, v80 = 0
+
+                                block6(v82: i32, v92: i32):
+@81d13                              v84 = iadd v82, v20
+@81d14                              v85 = uextend.i64 v84
+@81d14                              v86 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81d14                              v87 = iadd v86, v85
+@81d14                              v88 = uload8.i32 little region5 v87
+@81d19                              v89 = iconst.i32 37
+@81d1b                              v90 = icmp ne v88, v89  ; v89 = 37
+@81d1b                              v91 = uextend.i32 v90
+@81d1c                              brif v91, block9, block10
+
+                                block9:
+@81d20                              brif.i32 v88, block8(v82, v92), block11
+
+                                block11:
+@81d26                              v93 = icmp.i32 ugt v82, v92
+@81d26                              v94 = uextend.i32 v93
+@81d27                              brif v94, block12, block13
+
+                                block12:
+@81d2b                              v96 = iconst.i32 360
+@81d2e                              v97 = iadd.i32 v12, v96  ; v96 = 360
+@81d33                              v98 = iadd.i32 v92, v20
+@81d38                              v99 = isub.i32 v82, v92
+@81d39                              call fn4(v0, v0, v97, v98, v99)
+@81d3b                              jump block13
+
+                                block13:
+@81d40                              v103 = iconst.i32 360
+@81d43                              v104 = iadd.i32 v12, v103  ; v103 = 360
+@81d44                              call fn5(v0, v0, v2, v104)
+@81d47                              jump block2
+
+                                block10:
+@81d4e                              v105 = icmp.i32 ugt v82, v92
+@81d4e                              v106 = uextend.i32 v105
+@81d4f                              brif v106, block14, block15
+
+                                block14:
+@81d53                              v107 = iconst.i32 360
+@81d56                              v108 = iadd.i32 v12, v107  ; v107 = 360
+@81d5b                              v109 = iadd.i32 v92, v20
+@81d60                              v110 = isub.i32 v82, v92
+@81d61                              call fn4(v0, v0, v108, v109, v110)
+@81d63                              jump block15
+
+                                block15:
+@81d66                              v112 = iconst.i32 2
+@81d68                              v113 = iadd.i32 v82, v112  ; v112 = 2
+@81d9d                              v115 = iconst.i32 1
+@81d9f                              v116 = iadd.i32 v82, v115  ; v115 = 1
+@81da2                              v117 = iadd.i32 v20, v116
+@81da3                              v118 = uextend.i64 v117
+@81da3                              v119 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81da3                              v120 = iadd v119, v118
+@81da3                              v121 = uload8.i32 little region5 v120
+@81da8                              v122 = iconst.i32 70
+@81dab                              v123 = isub v121, v122  ; v122 = 70
+@81dac                              br_table v123, block19, [block37, block36, block35, block34, block32, block18, block18, block30, block18, block18, block29, block18, block28, block26, block25, block23, block22, block21, block18, block20, block18, block18, block18, block18, block18, block18, block18, block18, block18, block18, block17, block17, block38, block36, block18, block18, block33, block35, block34, block31, block18, block18, block29, block18, block18, block27, block18, block24, block18, block24]
+
+                                block38:
+@81de4                              v125 = f64const 0x1.dffdf3b645a1dp5
+@81def                              v126 = uextend.i64 v12
+@81def                              v127 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81def                              v128 = iadd v127, v126
+@81def                              v129 = iconst.i64 416
+@81def                              v130 = iadd v128, v129  ; v129 = 416
+@81def                              v131 = load.f64 little region5 v130
+@81df7                              v132 = f64const 0x1.dffdf3b645a1dp5
+@81e00                              v133 = fcmp gt v131, v132  ; v132 = 0x1.dffdf3b645a1dp5
+@81e00                              v134 = uextend.i32 v133
+@81e01                              v135 = select v134, v125, v131  ; v125 = 0x1.dffdf3b645a1dp5
+@81e02                              v136 = uextend.i64 v12
+@81e02                              v137 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81e02                              v138 = iadd v137, v136
+@81e02                              v139 = iconst.i64 16
+@81e02                              v140 = iadd v138, v139  ; v139 = 16
+@81e02                              store little region5 v135, v140
+@81e07                              v141 = iconst.i32 360
+@81e0a                              v142 = iadd.i32 v12, v141  ; v141 = 360
+@81e0b                              v143 = iconst.i32 0x458b
+@81e11                              v144 = iconst.i32 16
+@81e13                              v145 = iadd.i32 v12, v144  ; v144 = 16
+@81e14                              call fn6(v0, v0, v142, v143, v145)  ; v143 = 0x458b
+@81e16                              jump block8(v116, v113)
+
+                                block37:
+@81e1d                              v146 = uextend.i64 v12
+@81e1d                              v147 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81e1d                              v148 = iadd v147, v146
+@81e1d                              v149 = iconst.i64 392
+@81e1d                              v150 = iadd v148, v149  ; v149 = 392
+@81e1d                              v151 = load.i32 little region5 v150
+@81e21                              v152 = uextend.i64 v12
+@81e21                              v153 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81e21                              v154 = iadd v153, v152
+@81e21                              v155 = iconst.i64 32
+@81e21                              v156 = iadd v154, v155  ; v155 = 32
+@81e21                              store little region5 v151, v156
+@81e28                              v157 = uextend.i64 v12
+@81e28                              v158 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81e28                              v159 = iadd v158, v157
+@81e28                              v160 = iconst.i64 396
+@81e28                              v161 = iadd v159, v160  ; v160 = 396
+@81e28                              v162 = load.i64 little region5 v161
+@81e2c                              v163 = uextend.i64 v12
+@81e2c                              v164 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81e2c                              v165 = iadd v164, v163
+@81e2c                              v166 = iconst.i64 36
+@81e2c                              v167 = iadd v165, v166  ; v166 = 36
+@81e2c                              store little region5 v162, v167
+@81e31                              v168 = iconst.i32 360
+@81e34                              v169 = iadd.i32 v12, v168  ; v168 = 360
+@81e35                              v170 = iconst.i32 0x5c4f
+@81e3b                              v171 = iconst.i32 32
+@81e3d                              v172 = iadd.i32 v12, v171  ; v171 = 32
+@81e3e                              call fn6(v0, v0, v169, v170, v172)  ; v170 = 0x5c4f
+@81e40                              jump block8(v116, v113)
+
+                                block36:
+@81e45                              v173 = iconst.i32 312
+@81e48                              v174 = iadd.i32 v12, v173  ; v173 = 312
+@81e4b                              v175 = iconst.i32 384
+@81e4e                              v176 = iadd.i32 v12, v175  ; v175 = 384
+@81e4f                              v177 = iconst.i32 48
+@81e51                              v178 = call fn7(v0, v0, v174, v176, v177)  ; v177 = 48
+@81e57                              v179 = iconst.i32 0
+@81e59                              v180 = uextend.i64 v12
+@81e59                              v181 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81e59                              v182 = iadd v181, v180
+@81e59                              v183 = iconst.i64 353
+@81e59                              v184 = iadd v182, v183  ; v183 = 353
+@81e59                              istore8 little region5 v179, v184  ; v179 = 0
+@81e61                              v185 = uextend.i64 v12
+@81e61                              v186 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81e61                              v187 = iadd v186, v185
+@81e61                              v188 = iconst.i64 312
+@81e61                              v189 = iadd v187, v188  ; v188 = 312
+@81e61                              v190 = load.i64 little region5 v189
+@81e65                              v191 = iconst.i32 3
+@81e69                              v192 = uextend.i64 v12
+@81e69                              v193 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81e69                              v194 = iadd v193, v192
+@81e69                              v195 = iconst.i64 384
+@81e69                              v196 = iadd v194, v195  ; v195 = 384
+@81e69                              v197 = load.i64 little region5 v196
+@81e6d                              v198 = iconst.i64 0x0293_2e00
+@81e72                              v199 = iadd v197, v198  ; v198 = 0x0293_2e00
+@81e73                              v200 = iconst.i64 0x0526_5c00
+@81e78                              v201 = sdiv v199, v200  ; v200 = 0x0526_5c00
+@81e79                              v202 = ireduce.i32 v201
+@81e7a                              v203 = iconst.i32 7
+@81e7c                              v204 = srem v202, v203  ; v203 = 7
+@81e7d                              v205 = isub v191, v204  ; v191 = 3
+@81e7e                              v206 = iconst.i32 0x0526_5c00
+@81e83                              v207 = imul v205, v206  ; v206 = 0x0526_5c00
+@81e84                              v208 = sextend.i64 v207
+@81e85                              v209 = iadd v190, v208
+@81e86                              v210 = uextend.i64 v12
+@81e86                              v211 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81e86                              v212 = iadd v211, v210
+@81e86                              v213 = iconst.i64 312
+@81e86                              v214 = iadd v212, v213  ; v213 = 312
+@81e86                              store little region5 v209, v214
+@81e8c                              v215 = iconst.i32 312
+@81e8f                              v216 = iadd.i32 v12, v215  ; v215 = 312
+@81e90                              call fn8(v0, v0, v216)
+@81e95                              v217 = uextend.i64 v12
+@81e95                              v218 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81e95                              v219 = iadd v218, v217
+@81e95                              v220 = iconst.i64 320
+@81e95                              v221 = iadd v219, v220  ; v220 = 320
+@81e95                              v222 = load.i32 little region5 v221
+@81e9d                              v223 = iconst.i32 103
+@81ea0                              v224 = icmp.i32 eq v121, v223  ; v223 = 103
+@81ea0                              v225 = uextend.i32 v224
+@81ea1                              brif v225, block39, block40
+
+                                block39:
+@81ea7                              v226 = iconst.i32 100
+@81eaa                              v227 = srem.i32 v222, v226  ; v226 = 100
+@81eab                              v228 = uextend.i64 v12
+@81eab                              v229 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81eab                              v230 = iadd v229, v228
+@81eab                              v231 = iconst.i64 48
+@81eab                              v232 = iadd v230, v231  ; v231 = 48
+@81eab                              store little region5 v227, v232
+@81eb0                              v233 = iconst.i32 360
+@81eb3                              v234 = iadd.i32 v12, v233  ; v233 = 360
+@81eb4                              v235 = iconst.i32 0x5c59
+@81eba                              v236 = iconst.i32 48
+@81ebc                              v237 = iadd.i32 v12, v236  ; v236 = 48
+@81ebd                              call fn6(v0, v0, v234, v235, v237)  ; v235 = 0x5c59
+@81ebf                              jump block8(v116, v113)
+
+                                block40:
+@81ec6                              v238 = uextend.i64 v12
+@81ec6                              v239 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81ec6                              v240 = iadd v239, v238
+@81ec6                              v241 = iconst.i64 64
+@81ec6                              v242 = iadd v240, v241  ; v241 = 64
+@81ec6                              store.i32 little region5 v222, v242
+@81ecb                              v243 = iconst.i32 360
+@81ece                              v244 = iadd.i32 v12, v243  ; v243 = 360
+@81ecf                              v245 = iconst.i32 0x5c36
+@81ed5                              v246 = iconst.i32 -64
+@81ed7                              v247 = isub.i32 v12, v246  ; v246 = -64
+@81ed8                              call fn6(v0, v0, v244, v245, v247)  ; v245 = 0x5c36
+@81eda                              jump block8(v116, v113)
+
+                                block35:
+@81ee1                              v248 = uextend.i64 v12
+@81ee1                              v249 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81ee1                              v250 = iadd v249, v248
+@81ee1                              v251 = iconst.i64 404
+@81ee1                              v252 = iadd v250, v251  ; v251 = 404
+@81ee1                              v253 = load.i32 little region5 v252
+@81ee5                              v254 = uextend.i64 v12
+@81ee5                              v255 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81ee5                              v256 = iadd v255, v254
+@81ee5                              v257 = iconst.i64 80
+@81ee5                              v258 = iadd v256, v257  ; v257 = 80
+@81ee5                              store little region5 v253, v258
+@81eea                              v259 = iconst.i32 360
+@81eed                              v260 = iadd.i32 v12, v259  ; v259 = 360
+@81eee                              v261 = iconst.i32 0x5c59
+@81ef2                              v262 = iconst.i32 0x5c5e
+@81ef8                              v263 = iconst.i32 72
+@81efb                              v264 = icmp.i32 eq v121, v263  ; v263 = 72
+@81efb                              v265 = uextend.i32 v264
+@81efc                              v266 = select v265, v261, v262  ; v261 = 0x5c59, v262 = 0x5c5e
+@81eff                              v267 = iconst.i32 80
+@81f02                              v268 = iadd.i32 v12, v267  ; v267 = 80
+@81f03                              call fn6(v0, v0, v260, v266, v268)
+@81f05                              jump block8(v116, v113)
+
+                                block34:
+@81f0c                              v269 = uextend.i64 v12
+@81f0c                              v270 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81f0c                              v271 = iadd v270, v269
+@81f0c                              v272 = iconst.i64 404
+@81f0c                              v273 = iadd v271, v272  ; v272 = 404
+@81f0c                              v274 = load.i32 little region5 v273
+@81f12                              v275 = iconst.i32 12
+@81f14                              v276 = isub v274, v275  ; v275 = 12
+@81f19                              v277 = iconst.i32 12
+@81f1b                              v278 = icmp sgt v274, v277  ; v277 = 12
+@81f1b                              v279 = uextend.i32 v278
+@81f1c                              v280 = select v279, v276, v274
+@81f1f                              v281 = iconst.i32 12
+@81f23                              v282 = select v280, v280, v281  ; v281 = 12
+@81f24                              v283 = uextend.i64 v12
+@81f24                              v284 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81f24                              v285 = iadd v284, v283
+@81f24                              v286 = iconst.i64 96
+@81f24                              v287 = iadd v285, v286  ; v286 = 96
+@81f24                              store little region5 v282, v287
+@81f29                              v288 = iconst.i32 360
+@81f2c                              v289 = iadd.i32 v12, v288  ; v288 = 360
+@81f2d                              v290 = iconst.i32 0x5c59
+@81f31                              v291 = iconst.i32 0x5c5e
+@81f37                              v292 = iconst.i32 73
+@81f3a                              v293 = icmp.i32 eq v121, v292  ; v292 = 73
+@81f3a                              v294 = uextend.i32 v293
+@81f3b                              v295 = select v294, v290, v291  ; v290 = 0x5c59, v291 = 0x5c5e
+@81f3e                              v296 = iconst.i32 96
+@81f41                              v297 = iadd.i32 v12, v296  ; v296 = 96
+@81f42                              call fn6(v0, v0, v289, v295, v297)
+@81f44                              jump block8(v116, v113)
+
+                                block33:
+@81f4b                              v298 = iconst.i32 384
+@81f4e                              v299 = iadd.i32 v12, v298  ; v298 = 384
+@81f4f                              v300 = call fn9(v0, v0, v299)
+@81f52                              v301 = iconst.i32 1
+@81f54                              v302 = iadd v300, v301  ; v301 = 1
+@81f55                              v303 = uextend.i64 v12
+@81f55                              v304 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81f55                              v305 = iadd v304, v303
+@81f55                              v306 = iconst.i64 112
+@81f55                              v307 = iadd v305, v306  ; v306 = 112
+@81f55                              store little region5 v302, v307
+@81f5a                              v308 = iconst.i32 360
+@81f5d                              v309 = iadd.i32 v12, v308  ; v308 = 360
+@81f5e                              v310 = iconst.i32 0x5c3b
+@81f64                              v311 = iconst.i32 112
+@81f67                              v312 = iadd.i32 v12, v311  ; v311 = 112
+@81f68                              call fn6(v0, v0, v309, v310, v312)  ; v310 = 0x5c3b
+@81f6a                              jump block8(v116, v113)
+
+                                block32:
+@81f71                              v313 = uextend.i64 v12
+@81f71                              v314 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81f71                              v315 = iadd v314, v313
+@81f71                              v316 = iconst.i64 384
+@81f71                              v317 = iadd v315, v316  ; v316 = 384
+@81f71                              v318 = load.i64 little region5 v317
+@81f75                              v319 = fcvt_from_sint.f64 v318
+@81f76                              v320 = f64const 0x1.4997000000000p26
+@81f7f                              v321 = fdiv v319, v320  ; v320 = 0x1.4997000000000p26
+@81f80                              v322 = uextend.i64 v12
+@81f80                              v323 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81f80                              v324 = iadd v323, v322
+@81f80                              v325 = iconst.i64 128
+@81f80                              v326 = iadd v324, v325  ; v325 = 128
+@81f80                              store little region5 v321, v326
+@81f86                              v327 = iconst.i32 360
+@81f89                              v328 = iadd.i32 v12, v327  ; v327 = 360
+@81f8a                              v329 = iconst.i32 0x44e5
+@81f90                              v330 = iconst.i32 128
+@81f93                              v331 = iadd.i32 v12, v330  ; v330 = 128
+@81f94                              call fn6(v0, v0, v328, v329, v331)  ; v329 = 0x44e5
+@81f96                              jump block8(v116, v113)
+
+                                block31:
+@81f9d                              v332 = uextend.i64 v12
+@81f9d                              v333 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81f9d                              v334 = iadd v333, v332
+@81f9d                              v335 = iconst.i64 396
+@81f9d                              v336 = iadd v334, v335  ; v335 = 396
+@81f9d                              v337 = load.i32 little region5 v336
+@81fa1                              v338 = uextend.i64 v12
+@81fa1                              v339 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81fa1                              v340 = iadd v339, v338
+@81fa1                              v341 = iconst.i64 144
+@81fa1                              v342 = iadd v340, v341  ; v341 = 144
+@81fa1                              store little region5 v337, v342
+@81fa7                              v343 = iconst.i32 360
+@81faa                              v344 = iadd.i32 v12, v343  ; v343 = 360
+@81fab                              v345 = iconst.i32 0x5c59
+@81fb1                              v346 = iconst.i32 144
+@81fb4                              v347 = iadd.i32 v12, v346  ; v346 = 144
+@81fb5                              call fn6(v0, v0, v344, v345, v347)  ; v345 = 0x5c59
+@81fb7                              jump block8(v116, v113)
+
+                                block30:
+@81fbe                              v348 = uextend.i64 v12
+@81fbe                              v349 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81fbe                              v350 = iadd v349, v348
+@81fbe                              v351 = iconst.i64 408
+@81fbe                              v352 = iadd v350, v351  ; v351 = 408
+@81fbe                              v353 = load.i32 little region5 v352
+@81fc2                              v354 = uextend.i64 v12
+@81fc2                              v355 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81fc2                              v356 = iadd v355, v354
+@81fc2                              v357 = iconst.i64 160
+@81fc2                              v358 = iadd v356, v357  ; v357 = 160
+@81fc2                              store little region5 v353, v358
+@81fc8                              v359 = iconst.i32 360
+@81fcb                              v360 = iadd.i32 v12, v359  ; v359 = 360
+@81fcc                              v361 = iconst.i32 0x5c59
+@81fd2                              v362 = iconst.i32 160
+@81fd5                              v363 = iadd.i32 v12, v362  ; v362 = 160
+@81fd6                              call fn6(v0, v0, v360, v361, v363)  ; v361 = 0x5c59
+@81fd8                              jump block8(v116, v113)
+
+                                block29:
+@81fdd                              v364 = uextend.i64 v12
+@81fdd                              v365 = load.i64 notrap aligned readonly can_move region3 v0+56
+@81fdd                              v366 = iadd v365, v364
+@81fdd                              v367 = iconst.i64 404
+@81fdd                              v368 = iadd v366, v367  ; v367 = 404
+@81fdd                              v369 = load.i32 little region5 v368
+@81fe1                              v370 = iconst.i32 12
+@81fe3                              v371 = icmp sge v369, v370  ; v370 = 12
+@81fe3                              v372 = uextend.i32 v371
+@81fe4                              brif v372, block41, block42
+
+                                block41:
+@81fe8                              v373 = iconst.i32 360
+@81feb                              v374 = iadd.i32 v12, v373  ; v373 = 360
+@81fec                              v375 = iconst.i32 0x7919
+@81ff0                              v376 = iconst.i32 0x3f54
+@81ff6                              v377 = iconst.i32 112
+@81ff9                              v378 = icmp.i32 eq v121, v377  ; v377 = 112
+@81ff9                              v379 = uextend.i32 v378
+@81ffa                              v380 = select v379, v375, v376  ; v375 = 0x7919, v376 = 0x3f54
+@81ffb                              v381 = iconst.i32 2
+@81ffd                              call fn4(v0, v0, v374, v380, v381)  ; v381 = 2
+@81fff                              jump block8(v116, v113)
+
+                                block42:
+@82004                              v382 = iconst.i32 360
+@82007                              v383 = iadd.i32 v12, v382  ; v382 = 360
+@82008                              v384 = iconst.i32 0x7942
+@8200c                              v385 = iconst.i32 0x3fe1
+@82012                              v386 = iconst.i32 112
+@82015                              v387 = icmp.i32 eq v121, v386  ; v386 = 112
+@82015                              v388 = uextend.i32 v387
+@82016                              v389 = select v388, v384, v385  ; v384 = 0x7942, v385 = 0x3fe1
+@82017                              v390 = iconst.i32 2
+@82019                              call fn4(v0, v0, v383, v389, v390)  ; v390 = 2
+@8201b                              jump block8(v116, v113)
+
+                                block28:
+@82022                              v391 = uextend.i64 v12
+@82022                              v392 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82022                              v393 = iadd v392, v391
+@82022                              v394 = iconst.i64 404
+@82022                              v395 = iadd v393, v394  ; v394 = 404
+@82022                              v396 = load.i64 little region5 v395
+@82026                              v397 = uextend.i64 v12
+@82026                              v398 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82026                              v399 = iadd v398, v397
+@82026                              v400 = iconst.i64 176
+@82026                              v401 = iadd v399, v400  ; v400 = 176
+@82026                              store little region5 v396, v401
+@8202c                              v402 = iconst.i32 360
+@8202f                              v403 = iadd.i32 v12, v402  ; v402 = 360
+@82030                              v404 = iconst.i32 0x5c45
+@82036                              v405 = iconst.i32 176
+@82039                              v406 = iadd.i32 v12, v405  ; v405 = 176
+@8203a                              call fn6(v0, v0, v403, v404, v406)  ; v404 = 0x5c45
+@8203c                              jump block8(v116, v113)
+
+                                block27:
+@82041                              v407 = uextend.i64 v12
+@82041                              v408 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82041                              v409 = iadd v408, v407
+@82041                              v410 = iconst.i64 384
+@82041                              v411 = iadd v409, v410  ; v410 = 384
+@82041                              v412 = load.i64 little region5 v411
+@82049                              v413 = uextend.i64 v12
+@82049                              v414 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82049                              v415 = iadd v414, v413
+@82049                              v416 = iconst.i64 428
+@82049                              v417 = iadd v415, v416  ; v416 = 428
+@82049                              v418 = uload8.i32 little region5 v417
+@8204d                              v419 = iconst.i32 4
+@8204f                              v420 = band v418, v419  ; v419 = 4
+@82050                              brif v420, block43, block44
+
+                                block43:
+@82056                              v421 = iconst.i64 0xbfc8_3e53_2200
+@8205e                              v422 = isub.i64 v412, v421  ; v421 = 0xbfc8_3e53_2200
+@8205f                              v423 = fcvt_from_sint.f64 v422
+@82060                              v424 = f64const 0x1.f400000000000p9
+@82069                              v425 = fdiv v423, v424  ; v424 = 0x1.f400000000000p9
+@8206a                              v426 = uextend.i64 v12
+@8206a                              v427 = load.i64 notrap aligned readonly can_move region3 v0+56
+@8206a                              v428 = iadd v427, v426
+@8206a                              v429 = iconst.i64 208
+@8206a                              v430 = iadd v428, v429  ; v429 = 208
+@8206a                              store little region5 v425, v430
+@82070                              v431 = iconst.i32 360
+@82073                              v432 = iadd.i32 v12, v431  ; v431 = 360
+@82074                              v433 = iconst.i32 0x4592
+@8207a                              v434 = iconst.i32 208
+@8207d                              v435 = iadd.i32 v12, v434  ; v434 = 208
+@8207e                              call fn6(v0, v0, v432, v433, v435)  ; v433 = 0x4592
+@82080                              jump block8(v116, v113)
+
+                                block44:
+@82087                              v436 = iconst.i64 1000
+@8208a                              v437 = sdiv.i64 v412, v436  ; v436 = 1000
+@8208b                              v438 = iconst.i64 0x0031_18a3_6940
+@82092                              v439 = isub v437, v438  ; v438 = 0x0031_18a3_6940
+@82093                              v440 = uextend.i64 v12
+@82093                              v441 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82093                              v442 = iadd v441, v440
+@82093                              v443 = iconst.i64 192
+@82093                              v444 = iadd v442, v443  ; v443 = 192
+@82093                              store little region5 v439, v444
+@82099                              v445 = iconst.i32 360
+@8209c                              v446 = iadd.i32 v12, v445  ; v445 = 360
+@8209d                              v447 = iconst.i32 0x544e
+@820a3                              v448 = iconst.i32 192
+@820a6                              v449 = iadd.i32 v12, v448  ; v448 = 192
+@820a7                              call fn6(v0, v0, v446, v447, v449)  ; v447 = 0x544e
+@820a9                              jump block8(v116, v113)
+
+                                block26:
+@820b2                              v450 = uextend.i64 v12
+@820b2                              v451 = load.i64 notrap aligned readonly can_move region3 v0+56
+@820b2                              v452 = iadd v451, v450
+@820b2                              v453 = iconst.i64 416
+@820b2                              v454 = iadd v452, v453  ; v453 = 416
+@820b2                              v455 = load.f64 little region5 v454
+@820b8                              v456 = fabs v455
+@820b9                              v457 = f64const 0x1.0000000000000p31
+@820c2                              v458 = fcmp lt v456, v457  ; v457 = 0x1.0000000000000p31
+@820c2                              v459 = uextend.i32 v458
+@820c3                              brif v459, block46, block47
+
+                                block46:
+@820c7                              v460 = fcvt_to_sint.i32 v455
+@820c8                              jump block45(v460)
+
+                                block47:
+@820cb                              v461 = iconst.i32 -2147483648
+@820d1                              jump block45(v461)  ; v461 = -2147483648
+
+                                block45(v462: i32):
+@820d4                              v463 = uextend.i64 v12
+@820d4                              v464 = load.i64 notrap aligned readonly can_move region3 v0+56
+@820d4                              v465 = iadd v464, v463
+@820d4                              v466 = iconst.i64 224
+@820d4                              v467 = iadd v465, v466  ; v466 = 224
+@820d4                              store little region5 v462, v467
+@820da                              v469 = iconst.i32 360
+@820dd                              v470 = iadd.i32 v12, v469  ; v469 = 360
+@820de                              v471 = iconst.i32 0x5c59
+@820e4                              v472 = iconst.i32 224
+@820e7                              v473 = iadd.i32 v12, v472  ; v472 = 224
+@820e8                              call fn6(v0, v0, v470, v471, v473)  ; v471 = 0x5c59
+@820ea                              jump block8(v116, v113)
+
+                                block25:
+@820f1                              v474 = uextend.i64 v12
+@820f1                              v475 = load.i64 notrap aligned readonly can_move region3 v0+56
+@820f1                              v476 = iadd v475, v474
+@820f1                              v477 = iconst.i64 404
+@820f1                              v478 = iadd v476, v477  ; v477 = 404
+@820f1                              v479 = load.i64 little region5 v478
+@820f5                              v480 = uextend.i64 v12
+@820f5                              v481 = load.i64 notrap aligned readonly can_move region3 v0+56
+@820f5                              v482 = iadd v481, v480
+@820f5                              v483 = iconst.i64 240
+@820f5                              v484 = iadd v482, v483  ; v483 = 240
+@820f5                              store little region5 v479, v484
+@820ff                              v485 = uextend.i64 v12
+@820ff                              v486 = load.i64 notrap aligned readonly can_move region3 v0+56
+@820ff                              v487 = iadd v486, v485
+@820ff                              v488 = iconst.i64 416
+@820ff                              v489 = iadd v487, v488  ; v488 = 416
+@820ff                              v490 = load.f64 little region5 v489
+@82105                              v491 = fabs v490
+@82106                              v492 = f64const 0x1.0000000000000p31
+@8210f                              v493 = fcmp lt v491, v492  ; v492 = 0x1.0000000000000p31
+@8210f                              v494 = uextend.i32 v493
+@82110                              brif v494, block49, block50
+
+                                block49:
+@82114                              v495 = fcvt_to_sint.i32 v490
+@82115                              jump block48(v495)
+
+                                block50:
+@82118                              v496 = iconst.i32 -2147483648
+@8211e                              jump block48(v496)  ; v496 = -2147483648
+
+                                block48(v497: i32):
+@82121                              v498 = uextend.i64 v12
+@82121                              v499 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82121                              v500 = iadd v499, v498
+@82121                              v501 = iconst.i64 248
+@82121                              v502 = iadd v500, v501  ; v501 = 248
+@82121                              store little region5 v497, v502
+@82127                              v504 = iconst.i32 360
+@8212a                              v505 = iadd.i32 v12, v504  ; v504 = 360
+@8212b                              v506 = iconst.i32 0x5c40
+@82131                              v507 = iconst.i32 240
+@82134                              v508 = iadd.i32 v12, v507  ; v507 = 240
+@82135                              call fn6(v0, v0, v505, v506, v508)  ; v506 = 0x5c40
+@82137                              jump block8(v116, v113)
+
+                                block24:
+@8213c                              v509 = iconst.i32 360
+@8213f                              v510 = iadd.i32 v12, v509  ; v509 = 360
+@82140                              v511 = iconst.i32 1
+@82144                              v512 = uextend.i64 v12
+@82144                              v513 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82144                              v514 = iadd v513, v512
+@82144                              v515 = iconst.i64 384
+@82144                              v516 = iadd v514, v515  ; v515 = 384
+@82144                              v517 = load.i64 little region5 v516
+@82148                              v518 = iconst.i64 0x07b9_8a00
+@8214d                              v519 = iadd v517, v518  ; v518 = 0x07b9_8a00
+@8214e                              v520 = iconst.i64 0x0526_5c00
+@82153                              v521 = sdiv v519, v520  ; v520 = 0x0526_5c00
+@82154                              v522 = ireduce.i32 v521
+@82155                              v523 = iconst.i32 7
+@82157                              v524 = srem v522, v523  ; v523 = 7
+@8215a                              v525 = iconst.i32 48
+@8215c                              v526 = iadd v524, v525  ; v525 = 48
+@8215f                              v527 = iconst.i32 55
+@82163                              v528 = select v524, v526, v527  ; v527 = 55
+@82168                              v529 = iconst.i32 117
+@8216b                              v530 = icmp.i32 eq v121, v529  ; v529 = 117
+@8216b                              v531 = uextend.i32 v530
+@8216c                              v532 = select v531, v528, v526
+@8216d                              v533 = ireduce.i8 v532
+@8216d                              v534 = sextend.i32 v533
+@8216e                              call fn10(v0, v0, v510, v511, v534)  ; v511 = 1
+@82170                              jump block8(v116, v113)
+
+                                block23:
+@82177                              v535 = iconst.i32 384
+@8217a                              v536 = iadd.i32 v12, v535  ; v535 = 384
+@8217b                              v537 = call fn9(v0, v0, v536)
+@82180                              v538 = uextend.i64 v12
+@82180                              v539 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82180                              v540 = iadd v539, v538
+@82180                              v541 = iconst.i64 384
+@82180                              v542 = iadd v540, v541  ; v541 = 384
+@82180                              v543 = load.i64 little region5 v542
+@82184                              v544 = iconst.i64 0x07b9_8a00
+@82189                              v545 = iadd v543, v544  ; v544 = 0x07b9_8a00
+@8218a                              v546 = iconst.i64 0x0526_5c00
+@8218f                              v547 = sdiv v545, v546  ; v546 = 0x0526_5c00
+@82190                              v548 = ireduce.i32 v547
+@82191                              v549 = iconst.i32 7
+@82193                              v550 = srem v548, v549  ; v549 = 7
+@82194                              v551 = isub v537, v550
+@82195                              v552 = iconst.i32 7
+@82197                              v553 = iadd v551, v552  ; v552 = 7
+@82198                              v554 = iconst.i32 7
+@8219a                              v555 = sdiv v553, v554  ; v554 = 7
+@8219b                              v556 = uextend.i64 v12
+@8219b                              v557 = load.i64 notrap aligned readonly can_move region3 v0+56
+@8219b                              v558 = iadd v557, v556
+@8219b                              v559 = iconst.i64 256
+@8219b                              v560 = iadd v558, v559  ; v559 = 256
+@8219b                              store little region5 v555, v560
+@821a1                              v561 = iconst.i32 360
+@821a4                              v562 = iadd.i32 v12, v561  ; v561 = 360
+@821a5                              v563 = iconst.i32 0x5c59
+@821ab                              v564 = iconst.i32 256
+@821ae                              v565 = iadd.i32 v12, v564  ; v564 = 256
+@821af                              call fn6(v0, v0, v562, v563, v565)  ; v563 = 0x5c59
+@821b1                              jump block8(v116, v113)
+
+                                block22:
+@821b6                              v566 = iconst.i32 312
+@821b9                              v567 = iadd.i32 v12, v566  ; v566 = 312
+@821bc                              v568 = iconst.i32 384
+@821bf                              v569 = iadd.i32 v12, v568  ; v568 = 384
+@821c0                              v570 = iconst.i32 48
+@821c2                              v571 = call fn7(v0, v0, v567, v569, v570)  ; v570 = 48
+@821c8                              v572 = iconst.i32 0
+@821ca                              v573 = uextend.i64 v12
+@821ca                              v574 = load.i64 notrap aligned readonly can_move region3 v0+56
+@821ca                              v575 = iadd v574, v573
+@821ca                              v576 = iconst.i64 353
+@821ca                              v577 = iadd v575, v576  ; v576 = 353
+@821ca                              istore8 little region5 v572, v577  ; v572 = 0
+@821d2                              v578 = uextend.i64 v12
+@821d2                              v579 = load.i64 notrap aligned readonly can_move region3 v0+56
+@821d2                              v580 = iadd v579, v578
+@821d2                              v581 = iconst.i64 312
+@821d2                              v582 = iadd v580, v581  ; v581 = 312
+@821d2                              v583 = load.i64 little region5 v582
+@821d6                              v584 = iconst.i32 3
+@821da                              v585 = uextend.i64 v12
+@821da                              v586 = load.i64 notrap aligned readonly can_move region3 v0+56
+@821da                              v587 = iadd v586, v585
+@821da                              v588 = iconst.i64 384
+@821da                              v589 = iadd v587, v588  ; v588 = 384
+@821da                              v590 = load.i64 little region5 v589
+@821de                              v591 = iconst.i64 0x0293_2e00
+@821e3                              v592 = iadd v590, v591  ; v591 = 0x0293_2e00
+@821e4                              v593 = iconst.i64 0x0526_5c00
+@821e9                              v594 = sdiv v592, v593  ; v593 = 0x0526_5c00
+@821ea                              v595 = ireduce.i32 v594
+@821eb                              v596 = iconst.i32 7
+@821ed                              v597 = srem v595, v596  ; v596 = 7
+@821ee                              v598 = isub v584, v597  ; v584 = 3
+@821ef                              v599 = iconst.i32 0x0526_5c00
+@821f4                              v600 = imul v598, v599  ; v599 = 0x0526_5c00
+@821f5                              v601 = sextend.i64 v600
+@821f6                              v602 = iadd v583, v601
+@821f7                              v603 = uextend.i64 v12
+@821f7                              v604 = load.i64 notrap aligned readonly can_move region3 v0+56
+@821f7                              v605 = iadd v604, v603
+@821f7                              v606 = iconst.i64 312
+@821f7                              v607 = iadd v605, v606  ; v606 = 312
+@821f7                              store little region5 v602, v607
+@821fd                              v608 = iconst.i32 312
+@82200                              v609 = iadd.i32 v12, v608  ; v608 = 312
+@82201                              call fn8(v0, v0, v609)
+@82208                              v610 = iconst.i32 312
+@8220b                              v611 = iadd.i32 v12, v610  ; v610 = 312
+@8220c                              v612 = call fn9(v0, v0, v611)
+@8220f                              v613 = iconst.i32 7
+@82211                              v614 = sdiv v612, v613  ; v613 = 7
+@82212                              v615 = iconst.i32 1
+@82214                              v616 = iadd v614, v615  ; v615 = 1
+@82215                              v617 = uextend.i64 v12
+@82215                              v618 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82215                              v619 = iadd v618, v617
+@82215                              v620 = iconst.i64 272
+@82215                              v621 = iadd v619, v620  ; v620 = 272
+@82215                              store little region5 v616, v621
+@8221b                              v622 = iconst.i32 360
+@8221e                              v623 = iadd.i32 v12, v622  ; v622 = 360
+@8221f                              v624 = iconst.i32 0x5c59
+@82225                              v625 = iconst.i32 272
+@82228                              v626 = iadd.i32 v12, v625  ; v625 = 272
+@82229                              call fn6(v0, v0, v623, v624, v626)  ; v624 = 0x5c59
+@8222b                              jump block8(v116, v113)
+
+                                block21:
+@82232                              v627 = iconst.i32 384
+@82235                              v628 = iadd.i32 v12, v627  ; v627 = 384
+@82236                              v629 = call fn9(v0, v0, v628)
+@8223b                              v630 = uextend.i64 v12
+@8223b                              v631 = load.i64 notrap aligned readonly can_move region3 v0+56
+@8223b                              v632 = iadd v631, v630
+@8223b                              v633 = iconst.i64 384
+@8223b                              v634 = iadd v632, v633  ; v633 = 384
+@8223b                              v635 = load.i64 little region5 v634
+@8223f                              v636 = iconst.i64 0x0293_2e00
+@82244                              v637 = iadd v635, v636  ; v636 = 0x0293_2e00
+@82245                              v638 = iconst.i64 0x0526_5c00
+@8224a                              v639 = sdiv v637, v638  ; v638 = 0x0526_5c00
+@8224b                              v640 = ireduce.i32 v639
+@8224c                              v641 = iconst.i32 7
+@8224e                              v642 = srem v640, v641  ; v641 = 7
+@8224f                              v643 = isub v629, v642
+@82250                              v644 = iconst.i32 7
+@82252                              v645 = iadd v643, v644  ; v644 = 7
+@82253                              v646 = iconst.i32 7
+@82255                              v647 = sdiv v645, v646  ; v646 = 7
+@82256                              v648 = uextend.i64 v12
+@82256                              v649 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82256                              v650 = iadd v649, v648
+@82256                              v651 = iconst.i64 288
+@82256                              v652 = iadd v650, v651  ; v651 = 288
+@82256                              store little region5 v647, v652
+@8225c                              v653 = iconst.i32 360
+@8225f                              v654 = iadd.i32 v12, v653  ; v653 = 360
+@82260                              v655 = iconst.i32 0x5c59
+@82266                              v656 = iconst.i32 288
+@82269                              v657 = iadd.i32 v12, v656  ; v656 = 288
+@8226a                              call fn6(v0, v0, v654, v655, v657)  ; v655 = 0x5c59
+@8226c                              jump block8(v116, v113)
+
+                                block20:
+@82273                              v658 = uextend.i64 v12
+@82273                              v659 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82273                              v660 = iadd v659, v658
+@82273                              v661 = iconst.i64 392
+@82273                              v662 = iadd v660, v661  ; v661 = 392
+@82273                              v663 = load.i32 little region5 v662
+@82277                              v664 = uextend.i64 v12
+@82277                              v665 = load.i64 notrap aligned readonly can_move region3 v0+56
+@82277                              v666 = iadd v665, v664
+@82277                              v667 = iconst.i64 304
+@82277                              v668 = iadd v666, v667  ; v667 = 304
+@82277                              store little region5 v663, v668
+@8227d                              v669 = iconst.i32 360
+@82280                              v670 = iadd.i32 v12, v669  ; v669 = 360
+@82281                              v671 = iconst.i32 0x5c36
+@82287                              v672 = iconst.i32 304
+@8228a                              v673 = iadd.i32 v12, v672  ; v672 = 304
+@8228b                              call fn6(v0, v0, v670, v671, v673)  ; v671 = 0x5c36
+@8228d                              jump block8(v116, v113)
+
+                                block19:
+@82292                              v674 = iconst.i32 37
+@82294                              v675 = icmp.i32 eq v121, v674  ; v674 = 37
+@82294                              v676 = uextend.i32 v675
+@82295                              brif v676, block16, block51
+
+                                block51:
+@82297                              jump block18
+
+                                block18:
+@8229a                              v678 = iconst.i32 360
+@8229d                              v679 = iadd.i32 v12, v678  ; v678 = 360
+@8229e                              call fn11(v0, v0, v679)
+@822a1                              jump block2
+
+                                block17:
+@822a8                              v680 = uextend.i64 v12
+@822a8                              v681 = load.i64 notrap aligned readonly can_move region3 v0+56
+@822a8                              v682 = iadd v681, v680
+@822a8                              v683 = iconst.i64 400
+@822a8                              v684 = iadd v682, v683  ; v683 = 400
+@822a8                              v685 = load.i32 little region5 v684
+@822ac                              v686 = uextend.i64 v12
+@822ac                              v687 = load.i64 notrap aligned readonly can_move region3 v0+56
+@822ac                              v688 = iadd v687, v686
+@822ac                              store little region5 v685, v688
+@822b1                              v689 = iconst.i32 360
+@822b4                              v690 = iadd.i32 v12, v689  ; v689 = 360
+@822b5                              v691 = iconst.i32 0x5c59
+@822b9                              v692 = iconst.i32 0x5c5e
+@822bf                              v693 = iconst.i32 100
+@822c2                              v694 = icmp.i32 eq v121, v693  ; v693 = 100
+@822c2                              v695 = uextend.i32 v694
+@822c3                              v696 = select v695, v691, v692  ; v691 = 0x5c59, v692 = 0x5c5e
+@822c6                              call fn6(v0, v0, v690, v696, v12)
+@822c8                              jump block8(v116, v113)
+
+                                block16:
+@822cd                              v697 = iconst.i32 360
+@822d0                              v698 = iadd.i32 v12, v697  ; v697 = 360
+@822d1                              v699 = iconst.i32 1
+@822d3                              v700 = iconst.i32 37
+@822d5                              call fn10(v0, v0, v698, v699, v700)  ; v699 = 1, v700 = 37
+@822d7                              jump block8(v116, v113)
+
+                                block8(v701: i32, v709: i32):
+@822da                              v704 = iconst.i32 1
+@822dc                              v705 = iadd v701, v704  ; v704 = 1
+@822df                              jump block6(v705, v709)
+
+                                block2:
+@822e6                              v718 = iconst.i32 432
+@822e9                              v719 = iadd.i32 v12, v718  ; v718 = 432
+@822ea                              store notrap aligned region2 v719, v0+416
+@822ec                              jump block1
+
+                                block1:
+@822ec                              return
+}
